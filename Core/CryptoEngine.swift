@@ -2,8 +2,8 @@ import Foundation
 import CryptoKit
 
 class CryptoEngine {
-    // In a real app, this key would be stored in the Keychain
-    private static let symmetricKey = SymmetricKey(size: 256)
+    private static let keyData = "thisisaverysecretkeyforvaultdemo123".data(using: .utf8)! 
+    private static let symmetricKey = SymmetricKey(data: keyData)
     
     static func encrypt(_ data: Data) throws -> Data {
         let sealedBox = try AES.GCM.seal(data, using: symmetricKey)

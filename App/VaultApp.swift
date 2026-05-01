@@ -9,9 +9,7 @@ struct VaultApp: App {
             if security.isAuthenticated {
                 GalleryView()
             } else {
-                LockScreenView(security: security) {
-                    // In a real implementation, this callback would trigger navigation
-                }
+                LockScreenView(security: security)
             }
         }
     }

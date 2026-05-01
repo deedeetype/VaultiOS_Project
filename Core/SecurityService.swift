@@ -9,7 +9,7 @@ class SecurityService: ObservableObject {
         var error: NSError?
         
         if context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &error) {
-            context.evaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, localizedReason: "Accès au Coffre-Fort") { success, authenticationError in
+            context.evaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, localizedReason: "Accès au Coffre-Fort") { success, _ in
                 DispatchQueue.main.async {
                     self.isAuthenticated = success
                     completion(success)
