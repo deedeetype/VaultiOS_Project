@@ -1,0 +1,5 @@
+
+IMPORTANT: To make FaceID work, you MUST add the following key to your Info.plist:
+
+Key: NSFaceIDUsageDescription
+Value: 'Cette application utilise FaceID pour sécuriser l'accès à vos photos et vidéos personnelles.'
